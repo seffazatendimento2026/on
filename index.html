@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diego Grandi Fotografia LTDA</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.3/font/bootstrap-icons.css">
+    <style>
+        :root {
+            --primary-color: #1a237e;
+            --secondary-color: #ff9800;
+            --accent-color: #4a148c;
+            --light-color: #f5f5f5;
+            --dark-color: #212121;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: var(--dark-color);
+            line-height: 1.6;
+        }
+        
+        .navbar-brand {
+            font-weight: 700;
+            font-size: 1.8rem;
+        }
+        
+        .hero-section {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                        url('https://images.unsplash.com/photo-1542038784456-1ea8e935640e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1950&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 120px 0;
+            text-align: center;
+        }
+        
+        .section-title {
+            color: var(--primary-color);
+            border-bottom: 3px solid var(--secondary-color);
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+            display: inline-block;
+        }
+        
+        .highlight-box {
+            background-color: var(--light-color);
+            border-left: 5px solid var(--secondary-color);
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 0 5px 5px 0;
+        }
+        
+        .info-card {
+            border: none;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+            height: 100%;
+        }
+        
+        .info-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .info-card .card-header {
+            background-color: var(--primary-color);
+            color: white;
+            font-weight: 600;
+            padding: 15px;
+        }
+        
+        .icon-container {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            background-color: var(--secondary-color);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+        }
+        
+        .icon-container i {
+            font-size: 30px;
+            color: white;
+        }
+        
+        .services-section {
+            background-color: var(--light-color);
+            padding: 80px 0;
+        }
+        
+        .footer {
+            background-color: var(--dark-color);
+            color: white;
+            padding: 40px 0 20px;
+        }
+        
+        .footer a {
+            color: var(--secondary-color);
+            text-decoration: none;
+        }
+        
+        .footer a:hover {
+            text-decoration: underline;
+        }
+        
+        .company-info {
+            background-color: var(--accent-color);
+            color: white;
+            padding: 30px;
+            border-radius: 10px;
+            margin: 30px 0;
+        }
+        
+        .btn-custom {
+            background-color: var(--secondary-color);
+            color: white;
+            font-weight: 600;
+            padding: 12px 30px;
+            border-radius: 30px;
+            border: none;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-custom:hover {
+            background-color: var(--primary-color);
+            color: white;
+            transform: scale(1.05);
+        }
+        
+        .photo-gallery img {
+            border-radius: 8px;
+            transition: transform 0.3s ease;
+        }
+        
+        .photo-gallery img:hover {
+            transform: scale(1.03);
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top" style="background-color: var(--primary-color);">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="bi bi-camera me-2"></i>Diego Grandi Fotografia
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Início</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">Sobre</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#services">Serviços</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#gallery">Galeria</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contato</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <h1 class="display-4 fw-bold mb-4">Capturando Momentos Inesquecíveis</h1>
+            <p class="lead mb-4">Profissionalismo, criatividade e técnica para transformar seus momentos especiais em memórias eternas.</p>
+            <a href="#contact" class="btn btn-custom btn-lg">Agende sua sessão</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h2 class="section-title">Sobre a Empresa</h2>
+                    <p class="mb-4">A <strong>Diego Grandi Fotografia LTDA</strong> foi fundada em <strong>21 de agosto de 2021</strong> na cidade de <strong>Caxias do Sul, Rio Grande do Sul</strong>, com o objetivo de oferecer serviços fotográficos de alta qualidade para clientes que valorizam momentos especiais.</p>
+                    
+                    <div class="company-info">
+                        <h4 class="mb-3"><i class="bi bi-building me-2"></i>Informações Empresariais</h4>
+                        <p><strong>CNPJ:</strong> 43.221.330/0001-10</p>
+                        <p><strong>Atividade Principal:</strong> Comércio varejista de artigos do vestuário e acessórios (CNAE 47.81-4-00)</p>
+                        <p><strong>Situação Cadastral:</strong> <span class="badge bg-success">Ativa</span></p>
+                        <p><strong>Localização:</strong> Caxias do Sul - RS</p>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="highlight-box">
+                        <h3 class="mb-3"><i class="bi bi-stars text-warning me-2"></i>Nossa Missão</h3>
+                        <p class="mb-4">Transformar momentos passageiros em memórias eternas através da fotografia, com técnica apurada e sensibilidade artística para capturar a essência de cada história.</p>
+                        
+                        <h3 class="mb-3"><i class="bi bi-eye text-primary me-2"></i>Nossa Visão</h3>
+                        <p class="mb-4">Ser referência em fotografia na região sul do Brasil, reconhecida pela qualidade, inovação e satisfação dos clientes.</p>
+                        
+                        <h3 class="mb-3"><i class="bi bi-heart text-danger me-2"></i>Nossos Valores</h3>
+                        <p>Excelência técnica, criatividade, comprometimento, respeito às individualidades e paixão pela arte fotográfica.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Nossos Serviços</h2>
+            
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="info-card">
+                        <div class="card-header text-center">
+                            Fotografia de Casamento
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <div class="icon-container">
+                                <i class="bi bi-heart-fill"></i>
+                            </div>
+                            <h5 class="card-title">Casamentos</h5>
+                            <p class="card-text">Cobertura completa do seu dia especial, desde os preparativos até a festa, capturando cada emoção e detalhe.</p>
+                            <ul class="list-unstyled text-start">
+                                <li><i class="bi bi-check-circle text-success me-2"></i>Pré-casamento</li>
+                                <li><i class="bi bi-check-circle text-success me-2"></i>Cerimônia e festa</li>
+                                <li><i class="bi bi-check-circle text-success me-2"></i>Álbum premium</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="info-card">
+                        <div class="card-header text-center">
+                            Ensaios Corporativos
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <div class="icon-container">
+                                <i class="bi bi-briefcase-fill"></i>
+                            </div>
+                            <h5 class="card-title">Fotografia Corporativa</h5>
+                            <p class="card-text">Serviços profissionais para empresas, incluindo fotos de produtos, eventos corporativos e perfis profissionais.</p>
+                            <ul class="list-unstyled text-start">
+                                <li><i class="bi bi-check-circle text-success me-2"></i>Fotos de produtos</li>
+                                <li><i class="bi bi-check-circle text-success me-2"></i>Eventos corporativos</li>
+                                <li><i class="bi bi-check-circle text-success me-2"></i>Portfólio profissional</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="info-card">
+                        <div class="card-header text-center">
+                            Ensaios Pessoais
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <div class="icon-container">
+                                <i class="bi bi-person-fill"></i>
+                            </div>
+                            <h5 class="card-title">Ensaios Pessoais</h5>
+                            <p class="card-text">Ensaios fotográficos personalizados para famílias, gestantes, recém-nascidos, aniversários e formaturas.</p>
+                            <ul class="list-unstyled text-start">
+                                <li><i class="bi bi-check-circle text-success me-2"></i>Gestantes e newborns</li>
+                                <li><i class="bi bi-check-circle text-success me-2"></i>Família e crianças</li>
+                                <li><i class="bi bi-check-circle text-success me-2"></i>Aniversários</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-5">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Nossa Galeria</h2>
+            
+            <div class="row photo-gallery g-3">
+                <div class="col-md-4">
+                    <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" class="img-fluid" alt="Fotografia de casamento">
+                </div>
+                <div class="col-md-4">
+                    <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" class="img-fluid" alt="Fotografia corporativa">
+                </div>
+                <div class="col-md-4">
+                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" class="img-fluid" alt="Ensaio pessoal">
+                </div>
+            </div>
+            
+            <div class="text-center mt-4">
+                <p class="lead">Cada fotografia conta uma história única. Explore nosso portfólio completo.</p>
+                <button class="btn btn-custom" data-bs-toggle="modal" data-bs-target="#galleryModal">
+                    <i class="bi bi-images me-2"></i>Ver Mais Fotos
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5" style="background-color: var(--light-color);">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Entre em Contato</h2>
+            
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="mb-4">
+                        <h4 class="mb-3"><i class="bi bi-geo-alt-fill text-primary me-2"></i>Endereço</h4>
+                        <p>Caxias do Sul, Rio Grande do Sul, Brasil</p>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <h4 class="mb-3"><i class="bi bi-telephone-fill text-primary me-2"></i>Telefone</h4>
+                        <p>(54) 99999-9999</p>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <h4 class="mb-3"><i class="bi bi-envelope-fill text-primary me-2"></i>E-mail</h4>
+                        <p>contato@diegograndifotografia.com.br</p>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <h4 class="mb-3"><i class="bi bi-clock-fill text-primary me-2"></i>Horário de Atendimento</h4>
+                        <p>Segunda a Sexta: 9h às 18h</p>
+                        <p>Sábado: 9h às 12h</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-6">
+                    <form>
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Nome Completo</label>
+                            <input type="text" class="form-control" id="name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">E-mail</label>
+                            <input type="email" class="form-control" id="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="phone" class="form-label">Telefone</label>
+                            <input type="tel" class="form-control" id="phone">
+                        </div>
+                        <div class="mb-3">
+                            <label for="service" class="form-label">Serviço de Interesse</label>
+                            <select class="form-select" id="service">
+                                <option selected>Selecione um serviço</option>
+                                <option value="wedding">Fotografia de Casamento</option>
+                                <option value="corporate">Fotografia Corporativa</option>
+                                <option value="personal">Ensaios Pessoais</option>
+                                <option value="other">Outro</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Mensagem</label>
+                            <textarea class="form-control" id="message" rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-custom w-100">Enviar Mensagem</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5 class="mb-3">Diego Grandi Fotografia LTDA</h5>
+                    <p>Capturando momentos com excelência desde 2021.</p>
+                    <p>CNPJ: 43.221.330/0001-10</p>
+                </div>
+                
+                <div class="col-md-4">
+                    <h5 class="mb-3">Links Rápidos</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#home">Início</a></li>
+                        <li><a href="#about">Sobre</a></li>
+                        <li><a href="#services">Serviços</a></li>
+                        <li><a href="#gallery">Galeria</a></li>
+                        <li><a href="#contact">Contato</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-md-4">
+                    <h5 class="mb-3">Siga-nos</h5>
+                    <div class="d-flex">
+                        <a href="#" class="me-3 text-secondary fs-4"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="me-3 text-secondary fs-4"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="me-3 text-secondary fs-4"><i class="bi bi-whatsapp"></i></a>
+                        <a href="#" class="text-secondary fs-4"><i class="bi bi-pinterest"></i></a>
+                    </div>
+                    <p class="mt-3">© 2023 Diego Grandi Fotografia LTDA. Todos os direitos reservados.</p>
+                </div>
+            </div>
+            
+            <hr class="mt-4 mb-3">
+            
+            <div class="row">
+                <div class="col-md-12 text-center">
+                    <p class="mb-0">Desenvolvido com paixão pela fotografia e pela arte de eternizar momentos.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal for Gallery -->
+    <div class="modal fade" id="galleryModal" tabindex="-1" aria-labelledby="galleryModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="galleryModalLabel">Galeria Completa</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Esta é uma demonstração da galeria completa. Em um site real, aqui estariam todas as fotos organizadas por categoria.</p>
+                    <div class="row g-3">
+                        <div class="col-md-4">
+                            <img src="https://images.unsplash.com/photo-1519741497674-611481863552?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" class="img-fluid" alt="Fotografia 1">
+                        </div>
+                        <div class="col-md-4">
+                            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" class="img-fluid" alt="Fotografia 2">
+                        </div>
+                        <div class="col-md-4">
+                            <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" class="img-fluid" alt="Fotografia 3">
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 70,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Form submission handler
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Obrigado pelo seu contato! Entraremos em breve em contato com você.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
